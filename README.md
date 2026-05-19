@@ -14,9 +14,5 @@ This software started as a project for my Software Engineering class. After that
 
 <br>
 
-
-![Screen Shot](https://github.com/Procedurally-Generated-Human/Document-Management-System/blob/main/ScreenShot.jpeg)
-
-
-
+ 
 
