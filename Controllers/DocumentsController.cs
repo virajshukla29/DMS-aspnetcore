@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
@@ -11,6 +12,7 @@ using DemoDMS.Models;
 
 namespace DemoDMS.Controllers
 {
+    [Authorize]
     public class DocumentsController : Controller
     {
         private readonly IStringLocalizer<DocumentsController> _localizer;
